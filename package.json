@@ -1,0 +1,17 @@
+{
+  "name": "controlled-asset-withdrawals",
+  "version": "1.0.0",
+  "description": "Secure vault system with controlled asset withdrawals",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.1"
+  }
+}
